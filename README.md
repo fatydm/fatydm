@@ -1,43 +1,31 @@
+![Fatoumata Diarra — Je conçois, je développe, j’automatise.](./banniere.png)
 
-👩‍💻 **Faty : Cheffe de projet digital, IA & no-code / Développeuse Web Fullstack**
+**Développeuse full-stack & cheffe de projet digital, IA et automatisation**
 
---------------------------------------------------------------------------------------------------------------
+Je recherche une **alternance de 12 mois à partir du 25 janvier 2027**, à Paris ou en Île-de-France.
 
-🔎 **Recherche** : Une alternance pour une durée de 12 mois à partir du 25 janvier 2027 - Rythme 4.5j/semaine
+### À propos de moi
 
-FORMATION OREEGAMI: 
-- Maîtriser la gestion de projet (Agile, Waterfall, budgétisation, gestion des risques).
-- Comprendre l’UX, UI et les bases techniques pour collaborer avec des équipes de dev.
-- Utiliser les outils no-code (Airtable, Notion, Make, etc.) pour créer sites, apps, automatisations.
-- Exploiter l’IA générative pour enrichir les projets (textes, images, automatisations).
-- Élaborer une stratégie de marketing digital (SEO, réseaux sociaux, content marketing).
-- Analyser des données et utiliser le CRM pour améliorer l’expérience client.
+Après une formation commerciale, je me suis reconvertie dans le développement web avant de me spécialiser dans la gestion de projet digital, l’intelligence artificielle et l’automatisation.
 
-FORMATION ADA TECH SCHOOL:
+J’aime comprendre comment les choses fonctionnent, résoudre des problèmes et concevoir des outils qui facilitent le quotidien.
 
-🔭 J'explore chaque jour **JavaScript, React, Next.js et Node** pour construire des projets qui ont du sens. J'aime transformer des idées en applications fonctionnelles, propres et esthétiques.
+### Mon environnement technique
 
-🌱 En apprentissage continu : j'aime comprendre le pourquoi derrière le comment, qu'il s'agisse d'architecture, d'UX ou d'accessibilité.
+| Domaine | Technologies et outils |
+| --- | --- |
+| Front-end | HTML, CSS, Sass, JavaScript, TypeScript, React, Next.js |
+| Back-end | Node.js, Express, API REST |
+| Bases de données | PostgreSQL, Prisma, Supabase, Airtable |
+| IA & automatisation | ChatGPT, Claude, Make, n8n |
+| Gestion de projet | Notion, Slack, Figma, Git, GitHub |
 
-🚀 Objectif : contribuer à des projets open source, collaborer sur des applications utiles, et évoluer vers un poste de développeuse Fullstack, tout en continuant à apprendre et un jour pouvoir partager.
+### En ce moment
 
---------------------------------------------------------------------------------------------------------------
+- Je me forme à la gestion de projet digital et à l’IA chez Oreegami.
+- J’approfondis mes compétences en automatisation et en intégration d’IA.
+- Je continue à pratiquer le développement full-stack.
 
-🛠️ Stack actuelle :
-    - Outils : n8n, supabase, notion, airtable, make etc...
+### Me retrouver
 
-    - Frontend : HTML, CSS, Javascript, React, Next.js, Tailwind CSS
-    
-    - Backend : Node.js, Express, Python (vu quelques bases)
-    
-    - Base de données : PostgreSQL, Prisma, Neon
-  
-⚙️ Git & GitHub pour la gestion de projet
-
---------------------------------------------------------------------------------------------------------------
-
-📫 On peut échanger ?
-Si un de mes projets t'intéresse ou si tu souhaites m'avoir dans ton équipe pour que j'en apprennes davantage, n'hésite pas à me contacter ici ou sur LinkedIn: https://www.linkedin.com/in/fdiarra/
-
---------------------------------------------------------------------------------------------------------------
-
+[Portfolio](https://fatydm.github.io/fatydm.portfolio/) · [LinkedIn](https://www.linkedin.com/in/fdiarra/) · [Mon CV](https://fatydm.github.io/fatydm.portfolio/CV-DW-Portfolio.pdf)
